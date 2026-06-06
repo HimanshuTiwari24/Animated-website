@@ -1,0 +1,429 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'montserrat';
+    color: #fff;
+}
+*::selection{
+    background-color: #fff;
+    color: #95C11E;
+}
+
+body::-webkit-scrollbar{
+    display: block;
+    width: 5px;
+    background-color: #95C11E;
+}
+body::-webkit-scrollbar-thumb{
+    background-color: #fff;
+    border-radius: 50px ;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.nav {
+    height: 145px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0px 150px;
+    gap: 40px;
+    position: fixed;
+    z-index: 99;
+}
+
+.nav img {
+    height: 75px;
+}
+
+.nav h4 {
+    text-transform: uppercase;
+    font-size: 0.5rem;
+}
+
+.cursor {
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    position: fixed;
+    z-index: 99;
+    background-color: #95C11E;
+}
+
+.cursor-blur {
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    position: fixed;
+    z-index: 9;
+    background-color: #96c11e3b;
+    filter: blur(50px);
+}
+
+video {
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.main {
+    position: relative;
+    background-color: rgba(0, 0, 0, 0.37);
+}
+
+.page1 {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.page1 h1 {
+    font-size: 140px;
+    font-weight: 900;
+    position: relative;
+    z-index: 10;
+}
+
+.page1 h1::before {
+    content: "Eat. Drink. Play.";
+    position: absolute;
+    color: black;
+    top: -6px;
+    left: -6px;
+    -webkit-text-stroke: 2px #95C11E;
+    z-index: -1;
+}
+
+.page1 h2 {
+    font-size: 30px;
+    font-weight: 900;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+.page1 p {
+    font-size: 20px;
+    font-weight: 800;
+    width: 40%;
+}
+
+.page2 {
+    min-height: 100vh;
+    width: 100%;
+    z-index: 10;
+}
+
+.scroller {
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    position: relative;
+    z-index: 10;
+
+}
+
+.scroller::-webkit-scrollbar {
+    display: none;
+}
+
+.scrl-in {
+    display: inline-block;
+    white-space: nowrap;
+    animation-name: scroll;
+    animation-duration: 30s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+.scroller h4 {
+    display: inline-block;
+    font-size: 110px;
+    font-weight: 900;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    -webkit-text-stroke: 2px #95C11E;
+    color: transparent;
+    transition: all linear 1.2s;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+.scroller h4:hover {
+    color: #95C11E;
+}
+
+.about-us {
+    height: 40vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    position: relative;
+}
+
+.about-us img {
+    height: 180px;
+    width: 180px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.about-in {
+    text-align: center;
+    width: 40%;
+}
+
+.about-in h3 {
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 30px;
+    letter-spacing: 0.1em;
+}
+
+.about-in p {
+    font-size: 15px;
+    line-height: 26px;
+    color: white;
+}
+
+.cardscont {
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: relative;
+    z-index: 10;
+}
+
+.cards {
+    height: 80%;
+    width: 22%;
+    border-radius: 15px;
+    background-position: center;
+    background-size: cover;
+    z-index: 10;
+    overflow: hidden;
+    transition: all ease 0.8s;
+}
+
+.cards:hover {
+    transform: rotate3d(-1, 1, 0, 15deg);
+}
+
+#cards1 {
+    background-image: url(https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/home-toptracer-1024x682.jpg?strip=all&lossy=1&sharp=1&ssl=1);
+}
+
+#cards2 {
+    background-image: url(https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/hero-4-1024x1024.jpg?strip=all&lossy=1&sharp=1&ssl=1);
+}
+
+#cards3 {
+    background-image: url(https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/home-lessons-1024x682.jpg?strip=all&lossy=1&sharp=1&ssl=1);
+}
+
+.overlay {
+    height: 100%;
+    width: 100%;
+    background-color: #95C11E;
+    padding: 30px;
+    padding-top: 60px;
+    opacity: 0;
+    transition: all linear 1s;
+}
+
+.overlay:hover {
+    opacity: 1;
+}
+
+.overlay h4 {
+    color: black;
+    font-size: 25px;
+    text-transform: uppercase;
+    white-space: nowrap;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.overlay p {
+    color: black;
+    font-size: 0.8rem;
+}
+
+.greendiv {
+    height: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to left bottom, rgb(26, 165, 26), #95C11E);
+}
+
+.greendiv img {
+    height: 100%;
+    width: 12%;
+    object-fit: cover;
+}
+
+.greendiv h4 {
+    font-size: 25px;
+    font-weight: 800;
+    color: black;
+    width: 40%;
+    text-align: center;
+    text-transform: uppercase;
+    line-height: 30px;
+}
+
+.page3 {
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.page3>p {
+    font-size: 30px;
+    font-weight: 700;
+    width: 55%;
+    text-align: center;
+    line-height: 40px;
+    color: #fff;
+}
+
+.page4 {
+    height: 40vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    position: relative;
+}
+
+.elem {
+    height: 55%;
+    width: 22%;
+    border-radius: 15px;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.elem h2 {
+    height: 100%;
+    width: 100%;
+    background-color: #95C11E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: black;
+    font-weight: 800;
+    position: absolute;
+    z-index: 10;
+    transition: all ease 0.8s;
+}
+
+.elem img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    scale: 1.1;
+    transition: all ease 0.8s;
+}
+
+.elem:hover h2 {
+    color: white;
+    background: transparent;
+}
+
+.elem:hover img {
+    scale: 1;
+}
+
+.page4 h1 {
+    font-size: 70px;
+    position: absolute;
+    font-weight: 900;
+    top: 2.7%;
+    color: black;
+    -webkit-text-stroke: 2px white;
+}
+
+.footer {
+    height: 40vh;
+    width: 100%;
+    background: linear-gradient(to left bottom, rgb(26, 165, 26), #95C11E);
+    display: flex;
+    gap: 20px;
+    position: relative;
+}
+.footer div{
+    height: 100%;
+    width: 20%;
+
+}
+.ftrimg2{
+    height: 80px;
+    width: 80px;
+    position: absolute;
+    left: 8%;
+    top: 29%;
+}
+.ftrimg1{
+    height: 100%;
+    width: 100%;
+}
+.ftrcont1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 20px;
+    line-height: 1.5;
+    font-size: 20px;
+    font-weight: 900;
+}
+.ftrcont2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 20px;
+    line-height: 1.5;
+    font-size: 20px;
+    font-weight: 900;
+}
+.ftraddr{
+    padding-top: 70px;
+    font-size: 21px;
+    font-weight: 100;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footer h3,p{
+    color: black;
+}
+
